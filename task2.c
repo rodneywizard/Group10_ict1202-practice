@@ -2,7 +2,7 @@
 
 int main(void)
 {
-    printf("He said \"C is powerful\"\n");
-    printf("C:\\ICT1202\\practice.c\n");
+    printf("She said \"C is fun\"\n");
+    printf("C:\\ICT1202\\hello.c\n");
     return 0;
 }

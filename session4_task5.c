@@ -1,31 +1,31 @@
 #include <stdio.h>
 
-#define UNIT_ROLEX 2500
-#define UNIT_EGG   600
-#define UNIT_PACK  300
+#define ROLEX_PRICE 2000
+#define EGG_PRICE   500
+#define PACKING     200
 
 int main(void)
 {
-    int rolex_qty, egg_qty, take_away;
-    int rolex_total, egg_total, pack_total, order_total;
+    int rolex, eggs, takeaway;
+    int rolex_cost, egg_cost, packing, total;
 
     printf("Number of rolex: ");
-    scanf("%d", &rolex_qty);
+    scanf("%d", &rolex);
     printf("Extra eggs: ");
-    scanf("%d", &egg_qty);
+    scanf("%d", &eggs);
     printf("Takeaway (1 = yes, 0 = no): ");
-    scanf("%d", &take_away);
+    scanf("%d", &takeaway);
 
-    rolex_total = rolex_qty * UNIT_ROLEX;
-    egg_total = egg_qty * UNIT_EGG;
-    pack_total = take_away * UNIT_PACK;
-    order_total = rolex_total + egg_total + pack_total;
+    rolex_cost = rolex * ROLEX_PRICE;
+    egg_cost = eggs * EGG_PRICE;
+    packing = takeaway * PACKING;
+    total = rolex_cost + egg_cost + packing;
 
-    printf("\nMAMA GRACE'S ROLEX\n");
+    printf("\nMAMA SARAH'S ROLEX\n");
     printf("------------------\n");
-    printf("Rolex x %d:\t%d\n", rolex_qty, rolex_total);
-    printf("Eggs x %d:\t%d\n", egg_qty, egg_total);
-    printf("Packing:\t%d\n", pack_total);
-    printf("TOTAL:\t\t%d\n", order_total);
+    printf("Rolex x %d:\t%d\n", rolex, rolex_cost);
+    printf("Eggs x %d:\t%d\n", eggs, egg_cost);
+    printf("Packing:\t%d\n", packing);
+    printf("TOTAL:\t\t%d\n", total);
     return 0;
 }
